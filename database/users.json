@@ -1,0 +1,35 @@
+{
+  "04325006": {
+    "nim": "04325006", "nama": "Zainal Abidin", "password": "RI@2025@06",
+    "role": "super", "jabatan": "Ketua Angkatan", "prodi": "Rekayasa Informatika", "foto": ""
+  },
+  "04325004": {
+    "nim": "04325004", "nama": "Muhammad Sri Pandu Galih Prayitno", "password": "RI@2025@04",
+    "role": "power", "jabatan": "Ketua Prodi RI", "prodi": "Rekayasa Informatika", "foto": ""
+  },
+  "2024003": { 
+    "nim": "2024003", "nama": "Tiara Atikah Almasah", "password": "SI@2025@03",
+    "role": "power", "jabatan": "Ketua Prodi SI", "prodi": "Sistem Informasi", "foto": ""
+  },
+  "2024004": {
+    "nim": "2024004", "nama": "Hercules Putra Daniel", "password": "SK@2025@04",
+    "role": "power", "jabatan": "Ketua Prodi SK", "prodi": "Sistem Komputer", "foto": ""
+  },
+  "2024005": { "nim": "2024005", "nama": "Andi Saputra",     "password": "andi123",   "role": "user", "jabatan": "Anggota", "prodi": "Rekayasa Informatika", "foto": "" },
+  "2024006": { "nim": "2024006", "nama": "Mega Puspita",     "password": "mega123",   "role": "user", "jabatan": "Anggota", "prodi": "Rekayasa Informatika", "foto": "" },
+  "2024007": { "nim": "2024007", "nama": "Bagas Prasetyo",   "password": "bagas123",  "role": "user", "jabatan": "Anggota", "prodi": "Rekayasa Informatika", "foto": "" },
+  "2024008": { "nim": "2024008", "nama": "Sinta Maharani",   "password": "sinta123",  "role": "user", "jabatan": "Anggota", "prodi": "Rekayasa Informatika", "foto": "" },
+  "2024009": { "nim": "2024009", "nama": "Doni Herlambang",  "password": "doni123",   "role": "user", "jabatan": "Anggota", "prodi": "Rekayasa Informatika", "foto": "" },
+  "2024010": { "nim": "2024010", "nama": "Yuni Kartika",     "password": "yuni123",   "role": "user", "jabatan": "Anggota", "prodi": "Rekayasa Informatika", "foto": "" },
+  "2024011": { "nim": "2024011", "nama": "Hendra Wijaya",    "password": "hendra123", "role": "user", "jabatan": "Anggota", "prodi": "Sistem Informasi",     "foto": "" },
+  "2024012": { "nim": "2024012", "nama": "Rina Fitriani",    "password": "rina123",   "role": "user", "jabatan": "Anggota", "prodi": "Sistem Informasi",     "foto": "" },
+  "2024013": { "nim": "2024013", "nama": "Irfan Maulana",    "password": "irfan123",  "role": "user", "jabatan": "Anggota", "prodi": "Sistem Informasi",     "foto": "" },
+  "2024014": { "nim": "2024014", "nama": "Putri Handayani",  "password": "putri123",  "role": "user", "jabatan": "Anggota", "prodi": "Sistem Informasi",     "foto": "" },
+  "2024015": { "nim": "2024015", "nama": "Agus Santoso",     "password": "agus123",   "role": "user", "jabatan": "Anggota", "prodi": "Sistem Informasi",     "foto": "" },
+  "2024016": { "nim": "2024016", "nama": "Novi Anggraini",   "password": "novi123",   "role": "user", "jabatan": "Anggota", "prodi": "Sistem Informasi",     "foto": "" },
+  "2024017": { "nim": "2024017", "nama": "Reza Permana",     "password": "reza123",   "role": "user", "jabatan": "Anggota", "prodi": "Sistem Komputer",      "foto": "" },
+  "2024018": { "nim": "2024018", "nama": "Eka Wulandari",    "password": "eka123",    "role": "user", "jabatan": "Anggota", "prodi": "Sistem Komputer",      "foto": "" },
+  "2024019": { "nim": "2024019", "nama": "Bima Ardiansyah",  "password": "bima123",   "role": "user", "jabatan": "Anggota", "prodi": "Sistem Komputer",      "foto": "" },
+  "2024020": { "nim": "2024020", "nama": "Sari Oktaviani",   "password": "sari123",   "role": "user", "jabatan": "Anggota", "prodi": "Sistem Komputer",      "foto": "" },
+  "2024021": { "nim": "2024021", "nama": "Wahyu Hidayat",    "password": "wahyu123",  "role": "user", "jabatan": "Anggota", "prodi": "Sistem Komputer",      "foto": "" }
+}
